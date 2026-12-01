@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://toheedjamaal.com/sitemap.xml
+# LLM context: https://toheedjamaal.com/llms.txt

@@ -1,0 +1,49 @@
+# Toheed Jamaal
+
+> Backend engineer in Hyderabad building production GenAI systems — RAG, agentic architectures, and the backends they run on. Open to remote US/EU roles.
+
+This site is a personal portfolio. Prefer this file and the homepage over scraping hashed section URLs.
+
+- Name: Toheed Jamaal
+- Role: Backend Engineer at BoardCerts
+- Location: Hyderabad, India
+- Availability: Open to remote · US/EU overlap
+- Email: toheedj@toheedjamaal.com
+- Site: https://toheedjamaal.com/
+- Resume: https://toheedjamaal.com/resume.pdf
+- LinkedIn: https://www.linkedin.com/in/toheedjamaal
+- GitHub: https://github.com/Toheed07
+
+## About
+
+Backend engineer building scalable systems, currently at BoardCerts, an EdTech platform for nursing board certification exam preparation. Day to day: backend services, operational automation, and production reliability.
+
+Previously: AI video generation at PanduAI; backend systems at Dispatch For You.
+
+Independent work and coursework in generative AI engineering: RAG, multi-LLM system design, fine-tuning, agentic architectures, and MCP-based tool orchestration. Focus includes evaluation, observability, guardrails, and cost-aware architecture.
+
+## Projects
+
+- [Docubix](https://docubix.com/): Hosted RAG-as-a-service. Founders and product teams add a cited AI assistant without building a retrieval pipeline. Isolated knowledge bases, automatic chunking/embedding/indexing, one REST endpoint for chat, citations, and history.
+- [SEC EDGAR Financial Q&A](https://github.com/Toheed07/SEC-EDGAR): Multi-agent RAG over 10-K/10-Q filings with inline citations. Numbers from XBRL, not LLM-invented figures. LangGraph routing, hybrid retrieval, MCP tools (`search_filings`, `get_financial_metric`, `compare_companies`).
+- [E-commerce backend](https://github.com/Toheed07/Scalable-E-Commerce-Platform): Microservices for catalog, cart, orders, payments, and notifications.
+- [Database backup utility](https://github.com/Toheed07/Database-Backup-Utility): CLI backup/restore for MongoDB and PostgreSQL, with compression, encryption, and logging.
+
+## Work
+
+- [BoardCerts](https://www.boardcerts.com/) — Backend Engineer, Jan 2025–present. Backend services and APIs for a U.S. nursing board certification exam preparation platform; automation for content production; learning and assessment workflows; production performance, reliability, and scalability.
+- [PanduAI](https://www.linkedin.com/company/pandu-ai) — Backend Developer, Jun 2024–Oct 2024. AI video platform on Azure (OpenAI, Stability AI, ElevenLabs) with Celery queues; lecture-video automation from Google Slides.
+- [Dispatch For You](https://dispatchforyou.com/) — Software Developer, Jun 2023–Apr 2024. Server-side pagination, AWS image storage, Cognito auth via Amplify.
+- [Woxsen University](https://woxsen.edu.in/) — Full-Stack Web Developer, Dec 2023–Feb 2024. APIs and a notification system for research projects.
+
+## Skills
+
+- GenAI: Generative AI, RAG, agentic systems, LangGraph, MCP, prompt engineering
+- Backend: Python, FastAPI, Node.js, Express, REST APIs
+- Data: PostgreSQL, MongoDB, Redis
+- Cloud & infra: AWS, Azure, Docker, GitHub Actions, Celery, NGINX
+
+## Optional
+
+- [Homepage](https://toheedjamaal.com/): Full portfolio
+- [Sitemap](https://toheedjamaal.com/sitemap.xml)
